@@ -2,7 +2,7 @@
 
 This wiki is meant to be a community maintained page that links to projects, utilities, proposals and other things related to using Python in a humanitarian setting.
 
-# Humanitarian Data
+## Humanitarian Data
 
 [<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/centreLogo.jpg" width="150" height="90"/>](https://centre.humdata.org/)
 
@@ -14,7 +14,7 @@ The [Humanitarian Data Exchange (HDX)](https://data.humdata.org/) is an open pla
 
 The growing collection of datasets on HDX, managed by OCHA's Centre for Humanitarian Data, has been accessed by users in over 200 countries and territories.
 
-# Python Libraries
+## Python Libraries
 
 The Centre for Humanitarian Data has a suite of Python libraries that could be useful to humanitarian Python users and that are all publicly available on GitHub:
 
