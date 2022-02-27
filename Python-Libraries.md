@@ -11,7 +11,7 @@ This page contains information about libraries useful or relevant to humanitaria
 
 The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of Python libraries that are useful to humanitarian Python users. These are all publicly available on GitHub. They use modern build systems and are well documented and tested. They have good levels of test coverage. Contributions to the libraries are welcome!
 
-[HDX Python API](https://github.com/OCHA-DAP/hdx-python-api) is designed to enable you to easily develop code that interacts with the Humanitarian Data Exchange (HDX) platform. The major goal of the library is to make pushing and pulling data from HDX as simple as possible for the end user.
+[HDX Python API](https://github.com/OCHA-DAP/hdx-python-api) is designed to enable you to easily develop code that interacts with the [Humanitarian Data Exchange (HDX)](https://data.humdata.org/) humanitarian data sharing platform. The major goal of the library is to make pushing and pulling data from HDX as simple as possible for the end user.
 
 [HDX Python Country](https://github.com/OCHA-DAP/hdx-python-country) provides utilities to map between country and region codes and names, to convert between currencies and to match administrative level one names from different sources.
 
