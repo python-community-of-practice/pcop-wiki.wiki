@@ -5,7 +5,11 @@ This page contains information about useful sources of humanitarian data.
 
 ***
 
-[<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/hdx_new_logo_spelled.png"   width="340" height="70"/>](https://data.humdata.org/)
+[<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/centreLogo.jpg" width="150" height="90"/>](https://centre.humdata.org/)
+
+The [Centre for Humanitarian Data](https://centre.humdata.org/) is focused on increasing the use and impact of data in the humanitarian sector. Its vision is to create a future where all people involved in a humanitarian situation have access to the data they need, when and how they need it, to make responsible and informed decisions.<br>
+
+[<img align="right" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/hdx_new_logo_spelled.png"   width="340" height="70"/>](https://data.humdata.org/)
 
 ## Humanitarian Data Exchange
 
