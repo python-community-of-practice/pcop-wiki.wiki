@@ -5,7 +5,7 @@ This page contains information about libraries useful or relevant to humanitaria
 
 ***
 
-## Python Libraries from the HDX Team
+## Python Libraries from the Centre for Humanitarian Data
 
 The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of Python libraries that could be useful to humanitarian Python users and that are all publicly available on GitHub:
 
