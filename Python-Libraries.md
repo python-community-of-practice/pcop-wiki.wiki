@@ -9,7 +9,7 @@ This page contains information about libraries useful or relevant to humanitaria
 
 [<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/centreLogo.jpg" width="150" height="90"/>](https://centre.humdata.org/)
 
-The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of Python libraries that are useful to humanitarian Python users. These are all publicly available on GitHub. They use modern build systems and are well documented and tested. They have good levels of test coverage. Contributions to the libraries are welcome!<br><br>
+The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of Python libraries that are useful to humanitarian Python users. These are all publicly available on GitHub. They use modern build systems and are well documented and tested. They have good levels of test coverage. Contributions to the libraries are welcome!<br>
 
 [HDX Python API](https://github.com/OCHA-DAP/hdx-python-api) is designed to enable you to easily develop code that interacts with the Humanitarian Data Exchange (HDX) platform. The major goal of the library is to make pushing and pulling data from HDX as simple as possible for the end user.
 
