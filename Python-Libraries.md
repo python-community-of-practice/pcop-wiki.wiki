@@ -2,6 +2,9 @@
 
 This page contains information about libraries useful or relevant to humanitarian work that involves the use of Python.
 
+
+***
+
 ## Python Libraries from the HDX Team
 
 The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of Python libraries that could be useful to humanitarian Python users and that are all publicly available on GitHub:
@@ -17,3 +20,5 @@ The [Centre for Humanitarian Data](https://centre.humdata.org/) has a suite of P
 [HDX Python Scraper](https://github.com/OCHA-DAP/hdx-python-scraper) is designed to enable you to easily develop code that assembles data from one or more tabular sources that can be csv, xls, xlsx or JSON. It uses a YAML file that specifies for each source what needs to be read and allows some transformations to be performed on the data. The output is written to JSON, Google sheets and/or Excel
 
 [HDX Python GeoNode](https://github.com/OCHA-DAP/hdx-scraper-geonode) enables easy building of scrapers for extracting data from GeoNode servers
+
+***
