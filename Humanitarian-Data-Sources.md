@@ -21,9 +21,10 @@ HDX has a [rest API](https://docs.ckan.org/en/2.9/api/index.html) as well as a P
 ***
 ## HPC Tools
 
-[<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/blob/main/hpc_tools.png" width="150" height="90"/>](https://hum-insight.info/)
+[<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/blob/main/hpc_tools.png" width="150" height="60"/>](https://hum-insight.info/)  
+OCHA’s HPC.tools are online platforms that hosts Humanitarian Programme Cycle data (HPC). These tools consist of four unique platforms:<br>
 
-OCHA’s HPC.tools are online platforms that hosts Humanitarian Programme Cycle data (HPC). These tools consist of four unique platforms:
+
 ### Data Management Tools (for authenticated users)
 * [The Response, Planning and Monitoring Module (RPM)](https://plan.hpc.tools/)
 * [The Project Module (PM)](https://projects.hpc.tools/)
@@ -32,7 +33,7 @@ OCHA’s HPC.tools are online platforms that hosts Humanitarian Programme Cycle 
 * [Humanitarian Insight (Hum-Insight)](https://hum-insight.info/)
 
 ### HPC.tools API:
-[here](https://github.com/UN-OCHA/hpc-api/wiki) you will find documentation and guides to help you use the API located at https://api.hpc.tools/.
+in This [wiki](https://github.com/UN-OCHA/hpc-api/wiki) you will find documentation and guides to help you use the API located at https://api.hpc.tools/.
 
 
 ***
