@@ -8,7 +8,7 @@ The [Centre for Humanitarian Data](https://centre.humdata.org/) is focused on in
 
 [<img align="right" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/hdx_new_logo_spelled.png"   width="340" height="70"/>](https://data.humdata.org/)
 
-The Centre has a suite of [Python libraries](https://github.com/python-community-of-practice/pcop-wiki/wiki/Python-Libraries) that are useful to humanitarian Python users.
+The Centre has a suite of [Python Libraries](https://github.com/python-community-of-practice/pcop-wiki/wiki/Python-Libraries) that are useful to humanitarian Python users.
 
 ## Humanitarian Data Exchange
 
@@ -18,6 +18,6 @@ HDX is managed by OCHA's [Centre for Humanitarian Data](https://centre.humdata.o
 
 You may find it helpful to look at the [Frequently Asked Questions](https://data.humdata.org/faq) page on HDX.
 
-HDX has a [rest API](https://docs.ckan.org/en/2.9/api/index.html) as well as a Python library that simplifies interaction with the platform. The HDX Python API library is described on this site's [Python libraries](https://github.com/python-community-of-practice/pcop-wiki/wiki/Python-Libraries) page.
+HDX has a [rest API](https://docs.ckan.org/en/2.9/api/index.html) as well as a Python library that simplifies interaction with the platform. The HDX Python API library is described on this site's [Python Libraries](https://github.com/python-community-of-practice/pcop-wiki/wiki/Python-Libraries) page.
 
 ***
