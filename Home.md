@@ -4,5 +4,5 @@ This wiki is meant to be a community maintained pages that links to projects, ut
 
 # Contents
 
-* [Humanitarian Data](Humanitarian-Data-Sources) 
+* [Humanitarian Data Sources](Humanitarian-Data-Sources) 
 * [Python Libraries](Python-Libraries)
