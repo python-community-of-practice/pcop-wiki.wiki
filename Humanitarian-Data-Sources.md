@@ -32,7 +32,7 @@ OCHA’s HPC.tools are online platforms that hosts Humanitarian Programme Cycle 
 * [Financial Tracking Service (FTS)](https://fts.unocha.org/)
 * [Humanitarian Insight (Hum-Insight)](https://hum-insight.info/)
 
-#### HPC.tools API:
+#### HPC.tools API
 in This [wiki](https://github.com/UN-OCHA/hpc-api/wiki) you will find documentation and guides to help you use the API located at https://api.hpc.tools/.
 
 
