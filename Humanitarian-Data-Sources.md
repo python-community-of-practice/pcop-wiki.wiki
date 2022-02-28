@@ -1,7 +1,4 @@
-# Humanitarian Data Sources
-
 This page contains information about useful sources of humanitarian data.
-
 
 ***
 
