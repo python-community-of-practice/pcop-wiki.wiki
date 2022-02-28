@@ -1,7 +1,5 @@
 This page contains information about useful sources of humanitarian data.
 
-***
-
 [<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/centreLogo.jpg" width="150" height="90"/>](https://centre.humdata.org/)
 
 The [Centre for Humanitarian Data](https://centre.humdata.org/) is focused on increasing the use and impact of data in the humanitarian sector. Its vision is to create a future where all people involved in a humanitarian situation have access to the data they need, when and how they need it, to make responsible and informed decisions.<br>
@@ -22,6 +20,8 @@ HDX has a [rest API](https://docs.ckan.org/en/2.9/api/index.html) as well as a P
 
 ***
 ## HPC Tools
+
+[<img align="left" src="https://github.com/python-community-of-practice/pcop-wiki/raw/main/wiki_files/images/centreLogo.jpg" width="150" height="90"/>](https://centre.humdata.org/)
 
 OCHA’s HPC.tools are online platforms that hosts Humanitarian Programme Cycle data (HPC). These tools consist of four unique platforms:
 ### Data Management Tools (for authenticated users)
