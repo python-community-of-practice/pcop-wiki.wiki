@@ -1,9 +1,4 @@
-# Python Libraries
-
 This page contains information about libraries useful or relevant to humanitarian work that involves the use of Python.
-
-
-***
 
 ## Python Libraries from the Centre for Humanitarian Data
 
